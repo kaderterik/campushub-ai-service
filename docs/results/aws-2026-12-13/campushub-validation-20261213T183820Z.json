@@ -1,0 +1,32 @@
+[
+  {
+    "case": "Bos metin",
+    "status": 400,
+    "body": "{\"error\":\"VALIDATION_ERROR\",\"message\":\"Request body must contain a non-empty string field: text\"}"
+  },
+  {
+    "case": "Yalnizca bosluk",
+    "status": 400,
+    "body": "{\"error\":\"VALIDATION_ERROR\",\"message\":\"Request body must contain a non-empty string field: text\"}"
+  },
+  {
+    "case": "Eksik text",
+    "status": 400,
+    "body": "{\"error\":\"VALIDATION_ERROR\",\"message\":\"Request body must contain a non-empty string field: text\"}"
+  },
+  {
+    "case": "Sayisal text",
+    "status": 400,
+    "body": "{\"error\":\"VALIDATION_ERROR\",\"message\":\"Request body must contain a non-empty string field: text\"}"
+  },
+  {
+    "case": "Null text",
+    "status": 400,
+    "body": "{\"error\":\"VALIDATION_ERROR\",\"message\":\"Request body must contain a non-empty string field: text\"}"
+  },
+  {
+    "case": "Bozuk JSON",
+    "status": 400,
+    "body": "{\"error\":\"VALIDATION_ERROR\",\"message\":\"Request body must contain a non-empty string field: text\"}"
+  }
+]

@@ -9,6 +9,30 @@ Servis iki sınıflandırıcıyı destekler:
 
 Varsayılan sınıflandırıcı FakeClassifier'dır.
 
+## AWS HTTPS servisi
+
+13 Aralik 2026 tarihinde Dilara ve Kader tarafindan AWS EC2 uzerinde kuruldu.
+
+| Erisim | Adres |
+|---|---|
+| Base URL | https://campushub-ai-service.duckdns.org |
+| Health | https://campushub-ai-service.duckdns.org/health |
+| Swagger | https://campushub-ai-service.duckdns.org/docs |
+| OpenAPI | https://campushub-ai-service.duckdns.org/openapi.json |
+| Siniflandirma | `POST /ai/classify` |
+
+Canli ortam gercek modeli kullanir. HTTPS ve coklu kategori yaniti dogrulandi.
+Grup 3, `AI_SERVICE_URL` degerini Base URL olarak ayarlamalidir; gercek
+Event Service entegrasyonu ve ortak sozlesme onayi henuz tamamlanmamistir.
+
+[AWS kurulum ve test kaydi](docs/aws-deployment-2026-12-13.md), performans
+olcumlerinin kapsamini, modelin bilinen hatalarini ve kalan isleri aciklar.
+
+Kredi tasarrufu icin servis test saatleri disinda EC2 Stop ile durdurulabilir;
+kapaliyken bu adresler yanit vermez. Stop/Start sonrasi servis ve Nginx otomatik
+acildi, DuckDNS yeni IP'ye otomatik guncellendi. Acilis ve DNS yayilimi zaman
+alabilir. [Grup ici kapanis ve sunum notlari](docs/group5-internal-status.md).
+
 ## Kurulum — Windows (PowerShell)
 
 ```powershell

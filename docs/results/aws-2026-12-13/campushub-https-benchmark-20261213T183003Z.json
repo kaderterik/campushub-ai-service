@@ -1,0 +1,514 @@
+{
+  "summary": {
+    "utc": "2026-12-13T18:30:03.986523+00:00",
+    "url": "https://campushub-ai-service.duckdns.org/ai/classify",
+    "method": "30 sequential requests; previously warmed model",
+    "total": 30,
+    "successful": 30,
+    "failed": 0,
+    "mean_seconds": 1.1514316034666763,
+    "max_seconds": 1.37466330999996,
+    "p95_seconds": 1.3596338120000837,
+    "over_5_seconds": 0
+  },
+  "results": [
+    {
+      "index": 1,
+      "text": "Python programlama atölyesi düzenlenecek.",
+      "seconds": 1.3097140029999537,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9922800660133362
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.8261514902114868
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "text": "Üniversiteler arası voleybol turnuvası başlıyor.",
+      "seconds": 1.1634927079999215,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "SPORT",
+            "confidence": 0.9999193549156189
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.7164666056632996
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "text": "Öğrencilerin resimlerinden oluşan sergi ziyarete açılıyor.",
+      "seconds": 1.1594310020000194,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "OTHER",
+            "confidence": 0.0003576682647690177
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "text": "Şirketlerin katılacağı kariyer ve staj fuarı düzenlenecek.",
+      "seconds": 1.1666783310001847,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "CAREER",
+            "confidence": 0.9999167919158936
+          }
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "text": "Gönüllüler sahil temizliği için bir araya geliyor.",
+      "seconds": 1.157023454999944,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "SOCIAL",
+            "confidence": 0.9999120831489563
+          }
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "text": "Final sınav takvimi öğrenci sisteminde yayımlandı.",
+      "seconds": 1.129089717999932,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "OTHER",
+            "confidence": 0.18683576583862305
+          }
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "text": "Yazılım geliştirici staj programı başvuruları başladı.",
+      "seconds": 1.1147247119999975,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "text": "Yapay zekayla dijital resim üretme atölyesi yapılacak.",
+      "seconds": 1.1614040790000217,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.946571946144104
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.8556402325630188
+          }
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "text": "Tiyatro topluluğu yeni oyununu sahneleyecek.",
+      "seconds": 1.126743696000176,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "ART",
+            "confidence": 0.7988152503967285
+          }
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "text": "Robotik kulübü sensörler ve mikrodenetleyiciler üzerine uygulamalı bir eğitim düzenleyecek. Katılımcılar ekipler halinde bir robot prototipi geliştirecek.",
+      "seconds": 1.37466330999996,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9378969073295593
+          }
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "text": "Python programlama atölyesi düzenlenecek.",
+      "seconds": 1.0909810279999874,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9922800660133362
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.8261514902114868
+          }
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "text": "Üniversiteler arası voleybol turnuvası başlıyor.",
+      "seconds": 1.128445346000035,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "SPORT",
+            "confidence": 0.9999193549156189
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.7164666056632996
+          }
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "text": "Öğrencilerin resimlerinden oluşan sergi ziyarete açılıyor.",
+      "seconds": 1.1681388039999092,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "OTHER",
+            "confidence": 0.0003576682647690177
+          }
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "text": "Şirketlerin katılacağı kariyer ve staj fuarı düzenlenecek.",
+      "seconds": 1.159056074000091,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "CAREER",
+            "confidence": 0.9999167919158936
+          }
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "text": "Gönüllüler sahil temizliği için bir araya geliyor.",
+      "seconds": 1.121067991000018,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "SOCIAL",
+            "confidence": 0.9999120831489563
+          }
+        ]
+      }
+    },
+    {
+      "index": 16,
+      "text": "Final sınav takvimi öğrenci sisteminde yayımlandı.",
+      "seconds": 1.0925286520000554,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "OTHER",
+            "confidence": 0.18683576583862305
+          }
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "text": "Yazılım geliştirici staj programı başvuruları başladı.",
+      "seconds": 1.1334807920000003,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "text": "Yapay zekayla dijital resim üretme atölyesi yapılacak.",
+      "seconds": 1.1841876339999544,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.946571946144104
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.8556402325630188
+          }
+        ]
+      }
+    },
+    {
+      "index": 19,
+      "text": "Tiyatro topluluğu yeni oyununu sahneleyecek.",
+      "seconds": 1.098000367000168,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "ART",
+            "confidence": 0.7988152503967285
+          }
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "text": "Robotik kulübü sensörler ve mikrodenetleyiciler üzerine uygulamalı bir eğitim düzenleyecek. Katılımcılar ekipler halinde bir robot prototipi geliştirecek.",
+      "seconds": 1.279079880999916,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9378969073295593
+          }
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "text": "Python programlama atölyesi düzenlenecek.",
+      "seconds": 1.0306515049999234,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9922800660133362
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.8261514902114868
+          }
+        ]
+      }
+    },
+    {
+      "index": 22,
+      "text": "Üniversiteler arası voleybol turnuvası başlıyor.",
+      "seconds": 1.0802097000000686,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "SPORT",
+            "confidence": 0.9999193549156189
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.7164666056632996
+          }
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "text": "Öğrencilerin resimlerinden oluşan sergi ziyarete açılıyor.",
+      "seconds": 1.0673303330002,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "OTHER",
+            "confidence": 0.0003576682647690177
+          }
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "text": "Şirketlerin katılacağı kariyer ve staj fuarı düzenlenecek.",
+      "seconds": 1.0763603479999801,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "CAREER",
+            "confidence": 0.9999167919158936
+          }
+        ]
+      }
+    },
+    {
+      "index": 25,
+      "text": "Gönüllüler sahil temizliği için bir araya geliyor.",
+      "seconds": 1.070541035999895,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "SOCIAL",
+            "confidence": 0.9999120831489563
+          }
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "text": "Final sınav takvimi öğrenci sisteminde yayımlandı.",
+      "seconds": 1.0914619850000236,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "OTHER",
+            "confidence": 0.18683576583862305
+          }
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "text": "Yazılım geliştirici staj programı başvuruları başladı.",
+      "seconds": 1.071274250999977,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 28,
+      "text": "Yapay zekayla dijital resim üretme atölyesi yapılacak.",
+      "seconds": 1.2066848099998424,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.946571946144104
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.8556402325630188
+          }
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "text": "Tiyatro topluluğu yeni oyununu sahneleyecek.",
+      "seconds": 1.1708687410000493,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "ART",
+            "confidence": 0.7988152503967285
+          }
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "text": "Robotik kulübü sensörler ve mikrodenetleyiciler üzerine uygulamalı bir eğitim düzenleyecek. Katılımcılar ekipler halinde bir robot prototipi geliştirecek.",
+      "seconds": 1.3596338120000837,
+      "status": 200,
+      "success": true,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9378969073295593
+          }
+        ]
+      }
+    }
+  ]
+}
