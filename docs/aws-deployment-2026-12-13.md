@@ -19,10 +19,9 @@ Bu kayit, terminal ciktilari ve indirilen sonuc dosyalarina dayanir.
   5 dakikada gunceller. Manuel guncelleme ve gercek IP degisimiyle
   Stop/Start senaryosu basarili; DNS yayilimi gecikebilir.
 - SSH 22 kaynak IPv4 /32 ile sinirli. 80 ve 443 internetten acik.
-  8005 silinmis kural duzenleme ekrani goruldu. Yeni IP'ye Windows CMD'den
-  dogrudan 8005 istegi connection reset ile basarisiz oldu. Bu sonuc tek
-  basina AWS kuralinin kaydedildiginin kaniti degildir; kayitli inbound
-  kurallarinda yalnizca 22/80/443 kaldigi son konsol kontrolunde gorulmeli.
+  Son AWS inbound rules goruntusunde yalnizca 22/80/443 kayitli oldugu
+  dogrulandi; 8005 kurali yok. Yeni IP'ye Windows CMD'den dogrudan
+  8005 istegi de connection reset ile basarisiz oldu.
 - Durdurmak icin EC2 Stop kullanilir; Terminate silme islemidir.
   Stop sirasinda servis erisilemez, disk korunur ve disk maliyeti surer.
 
@@ -72,7 +71,6 @@ sifir kaynak maliyeti veya kesin kalan kullanim suresi kaniti degildir.
 - Grup 3 ile baslik/aciklama, tum predictions ve skorlarin kullanimi onayi.
 - Gercek Event Service ile tek/cok etiket kaydi, timeout ve kesinti testi.
 - Ortak repo erisimi, api-contracts PR ve sozlesme kabul kaydi (T20).
-- Kayitli AWS inbound kurallarinda yalnizca 22/80/443 kaldiginin goruntusu.
 - Yeni token kullanimi gerekiyorsa root token dosyasini guncelleme;
   hicbir gizli anahtar, e-posta veya odeme bilgisi kanit dosyalarina eklenmez.
 - Nihai rapor ve demo, tamamlanan canli entegrasyon kanitlariyla guncellenecek.

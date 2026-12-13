@@ -16,12 +16,11 @@ uygulama katkısı ile karıştırılmamalıdır.
 - Kaynak testinde örneklenen en yüksek RAM 947,1 MiB, CPU %100,83.
 - Canlı API'de altı geçersiz girdi 400 döndürdü.
 - Ayrı konteynerde 31 API/health testi geçti; 500/503 kontrollü taklitlerle sınandı.
+- AWS son kural goruntusunde yalnizca 22/80/443 kayitli; 8005 dis erisim kurali kaldirildi.
 - Ham ölçümler ve bilinen model hataları depoya eklendi.
 
 ## Grup içinde kapanacak idari kontroller
 
-- AWS'de kaydedilmiş inbound kuralları görüntülenmeli: yalnızca 22, 80, 443.
-  8005 denemesi bağlantı reseti verdi; bu tek başına kural kaydını ispatlamaz.
 - PR #15'in güncel değişiklikleri incelenmeli ve uygun bulunursa birleştirilmeli.
 - DuckDNS token'ı daha önce ekran görüntüsünde paylaşıldı. Yenilenmediyse
   hesap üzerinden yenilenmeli ve yalnızca sunucudaki root token dosyası
