@@ -1,0 +1,184 @@
+{
+  "summary": {
+    "concurrency": 2,
+    "total": 10,
+    "http_200": 10,
+    "failed": 0,
+    "requests_over_5_seconds": 0,
+    "mean_seconds": 2.0990192498999476,
+    "max_seconds": 2.1836879009997574,
+    "p95_seconds": 2.1836879009997574
+  },
+  "results": [
+    {
+      "index": 1,
+      "status": 200,
+      "seconds": 2.183160080000107,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "status": 200,
+      "seconds": 2.1836879009997574,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "status": 200,
+      "seconds": 2.031915324000238,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "status": 200,
+      "seconds": 2.0314865549999013,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "status": 200,
+      "seconds": 2.0931295989998944,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "status": 200,
+      "seconds": 2.093544419999944,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "status": 200,
+      "seconds": 2.1217619770000056,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "status": 200,
+      "seconds": 2.1228883349999705,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "status": 200,
+      "seconds": 2.0643406959998174,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "status": 200,
+      "seconds": 2.0642776119998416,
+      "response": {
+        "predictions": [
+          {
+            "category": "TECHNOLOGY",
+            "confidence": 0.9871416091918945
+          },
+          {
+            "category": "CAREER",
+            "confidence": 0.9730108380317688
+          }
+        ]
+      }
+    }
+  ]
+}

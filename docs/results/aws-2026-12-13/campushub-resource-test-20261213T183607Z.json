@@ -1,0 +1,254 @@
+{
+  "requests": [
+    {
+      "status": 200,
+      "seconds": 1.2379923060002511
+    },
+    {
+      "status": 200,
+      "seconds": 1.0965620169999966
+    },
+    {
+      "status": 200,
+      "seconds": 1.067461559000094
+    },
+    {
+      "status": 200,
+      "seconds": 1.0972860189999665
+    },
+    {
+      "status": 200,
+      "seconds": 1.105838524000319
+    },
+    {
+      "status": 200,
+      "seconds": 1.095217471000069
+    },
+    {
+      "status": 200,
+      "seconds": 1.1064572029999908
+    },
+    {
+      "status": 200,
+      "seconds": 1.0757063500000186
+    },
+    {
+      "status": 200,
+      "seconds": 1.123075071999665
+    },
+    {
+      "status": 200,
+      "seconds": 1.1146567480000158
+    },
+    {
+      "status": 200,
+      "seconds": 1.1005415250001533
+    },
+    {
+      "status": 200,
+      "seconds": 1.0671811309998702
+    },
+    {
+      "status": 200,
+      "seconds": 1.055042484000296
+    },
+    {
+      "status": 200,
+      "seconds": 1.0905802550000772
+    },
+    {
+      "status": 200,
+      "seconds": 1.1337725469998077
+    },
+    {
+      "status": 200,
+      "seconds": 1.1835671750000074
+    },
+    {
+      "status": 200,
+      "seconds": 1.1224892390000605
+    },
+    {
+      "status": 200,
+      "seconds": 1.133523888000127
+    },
+    {
+      "status": 200,
+      "seconds": 1.1151800490001733
+    },
+    {
+      "status": 200,
+      "seconds": 1.0902949650003393
+    }
+  ],
+  "samples": [
+    {
+      "utc": "2026-12-13T18:35:45.896103+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "89.37%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.17%",
+        "MemUsage": "946.7MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "154kB / 108kB",
+        "PIDs": "4"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:35:47.903595+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "99.75%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.18%",
+        "MemUsage": "947MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "156kB / 109kB",
+        "PIDs": "4"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:35:49.907056+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "99.24%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.18%",
+        "MemUsage": "947MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "157kB / 111kB",
+        "PIDs": "4"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:35:51.913453+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "99.31%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.17%",
+        "MemUsage": "946.7MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "159kB / 112kB",
+        "PIDs": "4"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:35:53.918168+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "99.83%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.18%",
+        "MemUsage": "947.1MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "160kB / 113kB",
+        "PIDs": "5"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:35:55.922713+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "100.32%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.18%",
+        "MemUsage": "947MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "161kB / 114kB",
+        "PIDs": "5"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:35:57.930292+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "99.78%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.18%",
+        "MemUsage": "946.8MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "163kB / 115kB",
+        "PIDs": "5"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:35:59.931321+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "100.26%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.18%",
+        "MemUsage": "947MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "164kB / 117kB",
+        "PIDs": "5"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:36:01.938690+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "100.26%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.18%",
+        "MemUsage": "947MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "166kB / 118kB",
+        "PIDs": "5"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:36:03.942776+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "99.47%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.18%",
+        "MemUsage": "946.8MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "168kB / 119kB",
+        "PIDs": "5"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:36:05.950635+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "100.83%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.18%",
+        "MemUsage": "946.8MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "168kB / 120kB",
+        "PIDs": "5"
+      }
+    },
+    {
+      "utc": "2026-12-13T18:36:07.949230+00:00",
+      "stats": {
+        "BlockIO": "499MB / 0B",
+        "CPUPerc": "13.25%",
+        "Container": "campushub-ai",
+        "ID": "b7d90ae8fc93",
+        "MemPerc": "12.17%",
+        "MemUsage": "946.6MiB / 7.594GiB",
+        "Name": "campushub-ai",
+        "NetIO": "169kB / 121kB",
+        "PIDs": "5"
+      }
+    }
+  ]
+}
