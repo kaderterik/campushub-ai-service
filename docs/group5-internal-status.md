@@ -19,12 +19,15 @@ uygulama katkısı ile karıştırılmamalıdır.
 - AWS son kural goruntusunde yalnizca 22/80/443 kayitli; 8005 dis erisim kurali kaldirildi.
 - Ham ölçümler ve bilinen model hataları depoya eklendi.
 
+DuckDNS token'i kullanici tarafindan yenilendi ve root'a ozel token dosyasi
+guncellendi. 13 Aralik 2026 19:24:01 UTC servis kaydi yeni kayitli
+anahtarla `DuckDNS update successful: 13.49.245.128` sonucunu verdi.
+Gizli deger belgeye veya Git'e eklenmedi.
+
 ## Grup içinde kapanacak idari kontroller
 
 - PR #15'in güncel değişiklikleri incelenmeli ve uygun bulunursa birleştirilmeli.
-- DuckDNS token'ı daha önce ekran görüntüsünde paylaşıldı. Yenilenmediyse
-  hesap üzerinden yenilenmeli ve yalnızca sunucudaki root token dosyası
-  güncellenmeli; token Git'e veya rapora yazılmamalı.
+
 
 ## Model kalitesi
 

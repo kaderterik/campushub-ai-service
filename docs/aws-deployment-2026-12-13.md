@@ -71,11 +71,16 @@ sifir kaynak maliyeti veya kesin kalan kullanim suresi kaniti degildir.
 - Grup 3 ile baslik/aciklama, tum predictions ve skorlarin kullanimi onayi.
 - Gercek Event Service ile tek/cok etiket kaydi, timeout ve kesinti testi.
 - Ortak repo erisimi, api-contracts PR ve sozlesme kabul kaydi (T20).
-- Yeni token kullanimi gerekiyorsa root token dosyasini guncelleme;
-  hicbir gizli anahtar, e-posta veya odeme bilgisi kanit dosyalarina eklenmez.
 - Nihai rapor ve demo, tamamlanan canli entegrasyon kanitlariyla guncellenecek.
 
 ## Kanit dosyalari
+
+### Token yenileme
+
+Kullanici DuckDNS token'ini yenileyip `/etc/duckdns/token` dosyasini
+guncelledi (root erisimi, mod 600). 19:24:01 UTC servis kaydinda
+`DuckDNS update successful: 13.49.245.128` goruldu. Gizli deger
+dokumantasyona eklenmedi.
 
 ### Stop/Start sonrasi son kontrol
 
