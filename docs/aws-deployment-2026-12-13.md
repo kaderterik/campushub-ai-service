@@ -16,11 +16,13 @@ Bu kayit, terminal ciktilari ve indirilen sonuc dosyalarina dayanir.
 - Model onbellegi `campushub-hf` volume'unda; volume silinmemeli.
 - DuckDNS updater root'a ozel token dosyasi kullanir; token repoya eklenmez.
   systemd timer enabled/active; acilistan 30 saniye sonra ve yaklasik her
-  5 dakikada gunceller. Manuel guncelleme basarili. Gercek IP degisimiyle
-  Stop/Start senaryosu henuz denenmedi; DNS yayilimi gecikebilir.
+  5 dakikada gunceller. Manuel guncelleme ve gercek IP degisimiyle
+  Stop/Start senaryosu basarili; DNS yayilimi gecikebilir.
 - SSH 22 kaynak IPv4 /32 ile sinirli. 80 ve 443 internetten acik.
-  8005 silinmis kural duzenleme ekrani goruldu; kaydetme ve disaridan
-  portun kapali oldugunun son kontrolu ayrica belgelenmeli.
+  8005 silinmis kural duzenleme ekrani goruldu. Yeni IP'ye Windows CMD'den
+  dogrudan 8005 istegi connection reset ile basarisiz oldu. Bu sonuc tek
+  basina AWS kuralinin kaydedildiginin kaniti degildir; kayitli inbound
+  kurallarinda yalnizca 22/80/443 kaldigi son konsol kontrolunde gorulmeli.
 - Durdurmak icin EC2 Stop kullanilir; Terminate silme islemidir.
   Stop sirasinda servis erisilemez, disk korunur ve disk maliyeti surer.
 
@@ -70,12 +72,30 @@ sifir kaynak maliyeti veya kesin kalan kullanim suresi kaniti degildir.
 - Grup 3 ile baslik/aciklama, tum predictions ve skorlarin kullanimi onayi.
 - Gercek Event Service ile tek/cok etiket kaydi, timeout ve kesinti testi.
 - Ortak repo erisimi, api-contracts PR ve sozlesme kabul kaydi (T20).
-- 8005 dis erisiminin kapatildiginin son dogrulamasi.
+- Kayitli AWS inbound kurallarinda yalnizca 22/80/443 kaldiginin goruntusu.
 - Yeni token kullanimi gerekiyorsa root token dosyasini guncelleme;
   hicbir gizli anahtar, e-posta veya odeme bilgisi kanit dosyalarina eklenmez.
 - Nihai rapor ve demo, tamamlanan canli entegrasyon kanitlariyla guncellenecek.
 
 ## Kanit dosyalari
+
+### Stop/Start sonrasi son kontrol
+
+13 Aralik 2026, kullanicinin paylastigi terminal ciktilari:
+
+- Ayni EC2 instance durdurulup tekrar acildi; genel IP
+  `51.20.81.38` yerine `13.49.245.128` oldu.
+- 19:10:25 UTC systemd kaydi: `DuckDNS update successful: 13.49.245.128`.
+- `getent ahostsv4` yeni IP'yi dondurdu; kullanici HTTPS health'in
+  tekrar acildigini bildirdi.
+- `docker compose ps`: elle baslatmadan `Up 3 minutes (healthy)`.
+- `systemctl is-active nginx`: `active`.
+- Windows CMD'den `curl` ile yeni IP'nin 8005 portuna istek:
+  `curl: (56) Recv failure: Connection was reset`.
+
+Sonuclar kullanicinin canli terminal paylasimindan aktarilmistir; ham
+benchmark JSON'larinin parcasi degildir. DNS timer'inin gecmis kaydi ve
+yeni DNS cevabi birlikte IP guncellemesini dogrular.
 
 [Ham sonuc dosyalari](results/aws-2026-12-13/). Kaynak testinde zaman
 ornekleri, hiz testlerinde yanitlar ve test edilen commit bu klasordedir.

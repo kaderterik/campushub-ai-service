@@ -28,6 +28,11 @@ Event Service entegrasyonu ve ortak sozlesme onayi henuz tamamlanmamistir.
 [AWS kurulum ve test kaydi](docs/aws-deployment-2026-12-13.md), performans
 olcumlerinin kapsamini, modelin bilinen hatalarini ve kalan isleri aciklar.
 
+Kredi tasarrufu icin servis test saatleri disinda EC2 Stop ile durdurulabilir;
+kapaliyken bu adresler yanit vermez. Stop/Start sonrasi servis ve Nginx otomatik
+acildi, DuckDNS yeni IP'ye otomatik guncellendi. Acilis ve DNS yayilimi zaman
+alabilir. [Grup ici kapanis ve sunum notlari](docs/group5-internal-status.md).
+
 ## Kurulum — Windows (PowerShell)
 
 ```powershell
