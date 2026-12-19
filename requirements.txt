@@ -1,7 +1,7 @@
 ﻿annotated-doc==0.0.5
 annotated-types==0.8.0
 anyio==4.15.1
-certifi==2026.7.22
+certifi==2026.10.18
 click==8.5.0
 colorama==0.4.6
 fastapi==0.144.0
@@ -10,7 +10,7 @@ httpcore==1.0.9
 httpx==0.28.1
 idna==3.20
 iniconfig==2.3.1
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
 packaging==26.3
 pluggy==1.7.0
 pydantic==2.14.1
@@ -21,11 +21,11 @@ starlette==1.8.0
 typing-inspection==0.4.4
 typing_extensions==4.16.0
 uvicorn==0.54.0
-huggingface_hub==0.36.2
+huggingface_hub==1.33.0
 safetensors==0.8.0
 sentencepiece==0.2.2
 tokenizers==0.22.2
 torch==2.14.1
-transformers==4.57.6
+transformers==5.10.2
 PyYAML==6.0.3
 psutil==7.2.2

@@ -1,0 +1,85 @@
+row,arm64_predictions,arm64_seconds,amd64_predictions,amd64_seconds
+1,"[{""category"": ""ART"", ""confidence"": 0.9683363437652588}, {""category"": ""SOCIAL"", ""confidence"": 0.95743727684021}, {""category"": ""TECHNOLOGY"", ""confidence"": 0.7814557552337646}, {""category"": ""CAREER"", ""confidence"": 0.7422349452972412}, {""category"": ""SPORT"", ""confidence"": 0.7273949384689331}]",0.60127,"[{""category"": ""ART"", ""confidence"": 0.9687084555625916}, {""category"": ""SOCIAL"", ""confidence"": 0.956916868686676}, {""category"": ""TECHNOLOGY"", ""confidence"": 0.7977932095527649}, {""category"": ""CAREER"", ""confidence"": 0.7384804487228394}, {""category"": ""SPORT"", ""confidence"": 0.7238953709602356}]",2.990795
+2,"[{""category"": ""OTHER"", ""confidence"": 0.00038446192047558725}]",0.618797,"[{""category"": ""OTHER"", ""confidence"": 0.0003785036678891629}]",3.445773
+3,"[{""category"": ""ART"", ""confidence"": 0.7638363242149353}]",0.52774,"[{""category"": ""ART"", ""confidence"": 0.7592253684997559}]",3.360969
+4,"[{""category"": ""SOCIAL"", ""confidence"": 0.9998655915260315}]",0.453008,"[{""category"": ""SOCIAL"", ""confidence"": 0.9998681545257568}]",3.01121
+5,"[{""category"": ""CAREER"", ""confidence"": 0.9751012921333313}]",0.563701,"[{""category"": ""CAREER"", ""confidence"": 0.9751190543174744}]",3.497664
+6,"[{""category"": ""CAREER"", ""confidence"": 0.7752646803855896}]",0.453378,"[{""category"": ""CAREER"", ""confidence"": 0.7735586166381836}]",3.003101
+7,"[{""category"": ""CAREER"", ""confidence"": 0.7829945683479309}]",0.523793,"[{""category"": ""CAREER"", ""confidence"": 0.7803279161453247}]",3.215926
+8,"[{""category"": ""OTHER"", ""confidence"": 0.0002420384407741949}]",0.574402,"[{""category"": ""OTHER"", ""confidence"": 0.00024203846987802535}]",3.45492
+9,"[{""category"": ""OTHER"", ""confidence"": 0.004399413242936134}]",0.544648,"[{""category"": ""OTHER"", ""confidence"": 0.004142016638070345}]",3.389047
+10,"[{""category"": ""OTHER"", ""confidence"": 0.22126655280590057}]",0.549367,"[{""category"": ""OTHER"", ""confidence"": 0.22160327434539795}]",3.688187
+11,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.8637942671775818}, {""category"": ""CAREER"", ""confidence"": 0.7477541565895081}]",0.601778,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.867260754108429}, {""category"": ""CAREER"", ""confidence"": 0.7553664445877075}]",3.076292
+12,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.7277820110321045}]",0.595602,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.7260372638702393}]",2.550848
+13,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.7201715111732483}]",0.585418,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.7233094573020935}]",2.967801
+14,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.8864203691482544}]",0.618745,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.8866168856620789}]",2.434068
+15,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9983547329902649}]",0.609786,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9983754754066467}]",2.478659
+16,"[{""category"": ""CAREER"", ""confidence"": 0.999761700630188}, {""category"": ""TECHNOLOGY"", ""confidence"": 0.9448836445808411}]",0.480318,"[{""category"": ""CAREER"", ""confidence"": 0.9997612237930298}, {""category"": ""TECHNOLOGY"", ""confidence"": 0.9436777830123901}]",1.909317
+17,"[{""category"": ""CAREER"", ""confidence"": 0.9998704791069031}, {""category"": ""TECHNOLOGY"", ""confidence"": 0.9902679920196533}]",0.454536,"[{""category"": ""CAREER"", ""confidence"": 0.9998739361763}, {""category"": ""TECHNOLOGY"", ""confidence"": 0.9902374148368835}]",1.90356
+18,"[{""category"": ""OTHER"", ""confidence"": 0.0005988371558487415}]",0.471578,"[{""category"": ""OTHER"", ""confidence"": 0.0006000071880407631}]",2.000672
+19,"[{""category"": ""CAREER"", ""confidence"": 0.956471860408783}, {""category"": ""TECHNOLOGY"", ""confidence"": 0.9382373094558716}]",0.453859,"[{""category"": ""CAREER"", ""confidence"": 0.9572927355766296}, {""category"": ""TECHNOLOGY"", ""confidence"": 0.9413179159164429}]",1.876697
+20,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9999145269393921}]",0.67302,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9999158382415771}]",2.994563
+21,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9316025972366333}]",0.653134,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9333397150039673}]",3.048977
+22,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.999869167804718}, {""category"": ""CAREER"", ""confidence"": 0.9736086130142212}]",0.782456,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9998701810836792}, {""category"": ""CAREER"", ""confidence"": 0.9768078923225403}]",3.8717
+23,"[{""category"": ""SOCIAL"", ""confidence"": 0.9591614603996277}]",0.736303,"[{""category"": ""SOCIAL"", ""confidence"": 0.964000940322876}]",3.533149
+24,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9989224672317505}]",0.78432,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9989266991615295}]",3.933779
+25,"[{""category"": ""OTHER"", ""confidence"": 0.0006959537276998162}]",0.630474,"[{""category"": ""OTHER"", ""confidence"": 0.0007096704794093966}]",3.54591
+26,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.8478417992591858}]",0.687165,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.8499711751937866}]",3.979636
+27,"[{""category"": ""SOCIAL"", ""confidence"": 0.9998375177383423}]",0.627988,"[{""category"": ""SOCIAL"", ""confidence"": 0.9998377561569214}]",3.660241
+28,"[{""category"": ""OTHER"", ""confidence"": 0.00013578569632954895}]",0.611659,"[{""category"": ""OTHER"", ""confidence"": 0.00013738607231061906}]",3.459702
+29,"[{""category"": ""OTHER"", ""confidence"": 0.00013765462790615857}]",1.60316,"[{""category"": ""OTHER"", ""confidence"": 0.00013738607231061906}]",3.091952
+30,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9245515465736389}]",2.026305,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9228308200836182}]",3.778884
+31,"[{""category"": ""SOCIAL"", ""confidence"": 0.8876192569732666}]",1.61849,"[{""category"": ""SOCIAL"", ""confidence"": 0.884713351726532}]",5.596395
+32,"[{""category"": ""OTHER"", ""confidence"": 0.00031015597051009536}]",2.08031,"[{""category"": ""OTHER"", ""confidence"": 0.0003089471720159054}]",4.152419
+33,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.8019357919692993}]",1.392373,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.8117506504058838}]",4.201007
+34,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.7973990440368652}]",1.356707,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.7964507937431335}]",2.940005
+35,"[{""category"": ""OTHER"", ""confidence"": 0.09957961738109589}]",1.269344,"[{""category"": ""OTHER"", ""confidence"": 0.10001829266548157}]",3.08274
+36,"[{""category"": ""OTHER"", ""confidence"": 0.29178744554519653}]",0.952438,"[{""category"": ""OTHER"", ""confidence"": 0.29462069272994995}]",2.656895
+37,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.997977077960968}]",0.889512,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9979888796806335}]",2.813495
+38,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9969215989112854}]",0.946816,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9969005584716797}]",3.127999
+39,"[{""category"": ""OTHER"", ""confidence"": 0.00020342697098385543}]",1.117998,"[{""category"": ""OTHER"", ""confidence"": 0.00020223873434588313}]",3.301772
+40,"[{""category"": ""OTHER"", ""confidence"": 0.19360435009002686}]",1.222366,"[{""category"": ""OTHER"", ""confidence"": 0.20087100565433502}]",3.515943
+41,"[{""category"": ""OTHER"", ""confidence"": 0.000358367309672758}]",0.60785,"[{""category"": ""OTHER"", ""confidence"": 0.00035350274993106723}]",2.914033
+42,"[{""category"": ""CAREER"", ""confidence"": 0.7318258881568909}]",0.560612,"[{""category"": ""CAREER"", ""confidence"": 0.7096232175827026}]",2.969035
+43,"[{""category"": ""CAREER"", ""confidence"": 0.9995867609977722}]",0.66979,"[{""category"": ""CAREER"", ""confidence"": 0.9995939135551453}]",2.887156
+44,"[{""category"": ""OTHER"", ""confidence"": 0.0003346960002090782}]",0.934044,"[{""category"": ""OTHER"", ""confidence"": 0.0003439709253143519}]",3.319733
+45,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9998300075531006}]",0.777954,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9998313784599304}]",2.892942
+46,"[{""category"": ""CAREER"", ""confidence"": 0.9064048528671265}]",0.790861,"[{""category"": ""CAREER"", ""confidence"": 0.9106646180152893}]",2.933591
+47,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.8734443783760071}]",0.850274,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.8593689203262329}]",2.996202
+48,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9998517632484436}]",0.921994,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9998551607131958}]",3.102602
+49,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9998813271522522}]",0.81675,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9998804330825806}]",2.985657
+50,"[{""category"": ""OTHER"", ""confidence"": 0.00017366597603540868}]",0.775798,"[{""category"": ""OTHER"", ""confidence"": 0.00017332717834506184}]",2.779763
+51,"[{""category"": ""OTHER"", ""confidence"": 0.00015659067139495164}]",1.026498,"[{""category"": ""OTHER"", ""confidence"": 0.0001559802913106978}]",3.773541
+52,"[{""category"": ""CAREER"", ""confidence"": 0.9993575811386108}]",1.213521,"[{""category"": ""CAREER"", ""confidence"": 0.9993638396263123}]",3.452473
+53,"[{""category"": ""SOCIAL"", ""confidence"": 0.9983958601951599}]",1.128375,"[{""category"": ""SOCIAL"", ""confidence"": 0.9984329342842102}]",4.578637
+54,"[{""category"": ""OTHER"", ""confidence"": 0.00019525369862094522}]",0.869427,"[{""category"": ""OTHER"", ""confidence"": 0.00019449260435067117}]",3.312444
+55,"[{""category"": ""OTHER"", ""confidence"": 0.051758524030447006}]",0.92624,"[{""category"": ""OTHER"", ""confidence"": 0.049606289714574814}]",3.315654
+56,"[{""category"": ""OTHER"", ""confidence"": 0.0252328310161829}]",0.947298,"[{""category"": ""OTHER"", ""confidence"": 0.024530937895178795}]",3.528307
+57,"[{""category"": ""CAREER"", ""confidence"": 0.9964342713356018}]",0.96891,"[{""category"": ""CAREER"", ""confidence"": 0.9964342713356018}]",3.322754
+58,"[{""category"": ""OTHER"", ""confidence"": 0.0007628131425008178}]",0.970548,"[{""category"": ""OTHER"", ""confidence"": 0.000810387369710952}]",3.912914
+59,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.7213507890701294}, {""category"": ""CAREER"", ""confidence"": 0.7178037762641907}]",0.981655,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.7268136143684387}, {""category"": ""CAREER"", ""confidence"": 0.7197777032852173}]",3.743734
+60,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.9990800023078918}, {""category"": ""CAREER"", ""confidence"": 0.7531036734580994}]",0.82018,"[{""category"": ""TECHNOLOGY"", ""confidence"": 0.999127209186554}, {""category"": ""CAREER"", ""confidence"": 0.7563576102256775}]",2.987184
+61,"[{""category"": ""OTHER"", ""confidence"": 0.00038296362617984414}]",0.790953,"[{""category"": ""OTHER"", ""confidence"": 0.00038147118175402284}]",2.873134
+62,"[{""category"": ""ART"", ""confidence"": 0.7745833396911621}]",1.010005,"[{""category"": ""ART"", ""confidence"": 0.7759445309638977}]",3.964699
+63,"[{""category"": ""SOCIAL"", ""confidence"": 0.8013923764228821}]",1.003324,"[{""category"": ""SOCIAL"", ""confidence"": 0.7796575427055359}]",3.92485
+64,"[{""category"": ""ART"", ""confidence"": 0.8348113298416138}, {""category"": ""CAREER"", ""confidence"": 0.7086159586906433}]",0.76208,"[{""category"": ""ART"", ""confidence"": 0.8338664174079895}, {""category"": ""CAREER"", ""confidence"": 0.7162185907363892}]",2.328601
+65,"[{""category"": ""ART"", ""confidence"": 0.8388118147850037}]",0.810315,"[{""category"": ""ART"", ""confidence"": 0.8364209532737732}]",2.407378
+66,"[{""category"": ""ART"", ""confidence"": 0.8337311148643494}]",0.717925,"[{""category"": ""ART"", ""confidence"": 0.8248854875564575}]",2.515733
+67,"[{""category"": ""ART"", ""confidence"": 0.8416955471038818}, {""category"": ""CAREER"", ""confidence"": 0.7390459179878235}]",0.756124,"[{""category"": ""ART"", ""confidence"": 0.8419556617736816}, {""category"": ""CAREER"", ""confidence"": 0.73829185962677}]",2.390931
+68,"[{""category"": ""ART"", ""confidence"": 0.7788175940513611}]",0.81583,"[{""category"": ""ART"", ""confidence"": 0.77797532081604}]",2.765228
+69,"[{""category"": ""ART"", ""confidence"": 0.8450494408607483}]",0.75431,"[{""category"": ""ART"", ""confidence"": 0.845687747001648}]",2.338604
+70,"[{""category"": ""ART"", ""confidence"": 0.9030380249023438}]",0.773498,"[{""category"": ""ART"", ""confidence"": 0.8906751871109009}]",2.506
+71,"[{""category"": ""ART"", ""confidence"": 0.8451772928237915}]",0.704764,"[{""category"": ""ART"", ""confidence"": 0.8396024703979492}]",2.302722
+72,"[{""category"": ""ART"", ""confidence"": 0.7866228222846985}]",0.776887,"[{""category"": ""ART"", ""confidence"": 0.7892337441444397}]",2.227959
+73,"[{""category"": ""ART"", ""confidence"": 0.8063956499099731}]",0.707607,"[{""category"": ""ART"", ""confidence"": 0.8073087930679321}]",2.406818
+74,"[{""category"": ""ART"", ""confidence"": 0.8394709229469299}]",0.802272,"[{""category"": ""ART"", ""confidence"": 0.8402589559555054}]",2.661282
+75,"[{""category"": ""SPORT"", ""confidence"": 0.9999072551727295}]",0.74758,"[{""category"": ""SPORT"", ""confidence"": 0.9999107718467712}]",2.586764
+76,"[{""category"": ""SPORT"", ""confidence"": 0.9998008608818054}]",0.72391,"[{""category"": ""SPORT"", ""confidence"": 0.9997896552085876}]",2.43004
+77,"[{""category"": ""SPORT"", ""confidence"": 0.9998355507850647}]",0.766485,"[{""category"": ""SPORT"", ""confidence"": 0.9998368620872498}]",2.578594
+78,"[{""category"": ""OTHER"", ""confidence"": 0.0005326520185917616}]",0.700821,"[{""category"": ""OTHER"", ""confidence"": 0.0005254230345599353}]",2.255956
+79,"[{""category"": ""SPORT"", ""confidence"": 0.9998618364334106}]",0.724192,"[{""category"": ""SPORT"", ""confidence"": 0.9998610019683838}]",2.43785
+80,"[{""category"": ""SPORT"", ""confidence"": 0.999836802482605}]",0.588384,"[{""category"": ""SPORT"", ""confidence"": 0.9998384714126587}]",2.074947
+81,"[{""category"": ""SPORT"", ""confidence"": 0.9998683929443359}]",0.695392,"[{""category"": ""SPORT"", ""confidence"": 0.9998709559440613}]",2.126054
+82,"[{""category"": ""SPORT"", ""confidence"": 0.9998704791069031}]",0.697275,"[{""category"": ""SPORT"", ""confidence"": 0.999868631362915}]",2.310203
+83,"[{""category"": ""SPORT"", ""confidence"": 0.9998652338981628}]",0.79273,"[{""category"": ""SPORT"", ""confidence"": 0.9998652935028076}]",2.261155
+84,"[{""category"": ""SPORT"", ""confidence"": 0.9998946785926819}]",0.612992,"[{""category"": ""SPORT"", ""confidence"": 0.9998952746391296}]",2.028179
