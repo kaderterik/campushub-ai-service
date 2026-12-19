@@ -360,8 +360,10 @@ olmadan açılabilir:
 docker run -d --name campushub-ai-offline --network none \
   -e CLASSIFIER_BACKEND=real -e HF_HUB_OFFLINE=1 \
   -v campushub-hf:/home/appuser campushub-ai-service
-docker exec campushub-ai-offline curl -s http://localhost:8005/health
+docker exec campushub-ai-offline python -c "import urllib.request as u; print(u.urlopen('http://127.0.0.1:8005/health').read().decode())"
 ```
+
+19 Aralık 2026 imajında kabuk, curl, tar ve pip yoktur. Sağlık kontrolü Python ile çalışır. Aşağıdaki isteğe bağlı kopyalama ve arşiv işlemleri ayrı bir BusyBox konteyneri kullanır. Dolu önbelleği korumak için kopyalama ve geri yükleme komutlarını yalnızca boş hedefte kullanın.
 
 Model daha önce yerelde (venv ile) indirildiyse, tekrar indirmek yerine
 Windows/macOS önbelleğinden volume'a kopyalanabilir:
@@ -369,7 +371,7 @@ Windows/macOS önbelleğinden volume'a kopyalanabilir:
 ```bash
 docker run --rm --user root \
   -v ~/.cache/huggingface/hub:/src:ro -v campushub-hf:/home/appuser \
-  campushub-ai-service sh -c "rm -rf /home/appuser/.cache/huggingface && mkdir -p /home/appuser/.cache/huggingface && cp -r /src /home/appuser/.cache/huggingface/hub && chown -R appuser:appuser /home/appuser/.cache"
+  busybox:1.37 sh -ec "test ! -e /home/appuser/.cache/huggingface && mkdir -p /home/appuser/.cache/huggingface && cp -a /src /home/appuser/.cache/huggingface/hub && chown -R 1000:1000 /home/appuser/.cache"
 ```
 
 Windows cmd'de `~/.cache/...` yerine `%USERPROFILE%\.cache\huggingface\hub`
@@ -397,8 +399,9 @@ docker compose down                   # volume ve imaj kalır
 Hazırlanan bilgisayarda (proje klasöründe):
 
 ```bash
-docker save -o campushub-ai-service.tar campushub-ai-service
-docker run --rm --user root -v campushub-hf:/home/appuser -v "$PWD":/backup campushub-ai-service tar czf /backup/campushub-hf.tgz -C /home/appuser .cache/huggingface
+docker pull busybox:1.37
+docker save -o campushub-ai-service.tar campushub-ai-service busybox:1.37
+docker run --rm --user root -v campushub-hf:/home/appuser:ro -v "$PWD":/backup busybox:1.37 tar czf /backup/campushub-hf.tgz -C /home/appuser .cache/huggingface
 ```
 
 `campushub-ai-service.tar` ve `campushub-hf.tgz` dosyalarını USB ile demo
@@ -406,7 +409,7 @@ bilgisayarının proje klasörüne kopyalayın, sonra orada:
 
 ```bash
 docker load -i campushub-ai-service.tar
-docker run --rm --user root -v campushub-hf:/home/appuser -v "$PWD":/backup campushub-ai-service sh -c "tar xzf /backup/campushub-hf.tgz -C /home/appuser && chown -R appuser:appuser /home/appuser/.cache"
+docker run --rm --user root -v campushub-hf:/home/appuser -v "$PWD":/backup:ro busybox:1.37 sh -ec "test ! -e /home/appuser/.cache/huggingface && tar xzf /backup/campushub-hf.tgz -C /home/appuser && chown -R 1000:1000 /home/appuser/.cache"
 ```
 
 Windows cmd'de `"$PWD"` yerine `"%cd%"` yazılır. Bu iki dosya Git'e eklenmez.
